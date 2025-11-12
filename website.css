@@ -1,0 +1,117 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(62, 81, 114);
+  padding: 0px 20px;
+  height: 70px;
+}
+.nav img {
+  height: 70px;
+}
+
+.b1 {
+  color: white;
+  background-color: green;
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+.menus a {
+  text-decoration: none;
+  margin: 0px 10px;
+  font-size: larger;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.menus a:hover {
+  background-color: white;
+  color: black;
+}
+.banner {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  animation: fadeVideo 6s ease-in-out infinite;
+}
+
+@keyframes fadeVideo {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.containers {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.content {
+  position: absolute;
+  opacity: 0;
+  text-align: center;
+  color: black;
+  font-size: xx-large;
+  text-shadow: 0 0 10px #75aec7, 0 0 20px #757d80, 0 0 40px #8c9295,
+    0 0 80px #65a4be;
+}
+
+.content1 {
+  animation: fadeContent 12s infinite;
+}
+
+.content2 {
+  animation: fadeContent 12s infinite;
+  animation-delay: 4s;
+}
+
+.content3 {
+  animation: fadeContent 12s infinite;
+  animation-delay: 8s;
+}
+
+/* Keyframes controlling opacity */
+@keyframes fadeContent {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
